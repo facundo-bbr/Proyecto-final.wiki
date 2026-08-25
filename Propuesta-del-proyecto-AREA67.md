@@ -1,16 +1,16 @@
-#Información del Proyecto
+# Información del Proyecto
 
-##Juego: Area67
+## Juego: Area67
 
-##Desarrolladores: Barbaran, Mongelos, Mejia
+## Desarrolladores: Barbaran, Mongelos, Mejia
 
-##Lenguaje: Java (Eclipse)
+## Lenguaje: Java (Eclipse)
 
-##Plataforma: PC
+## Plataforma: PC
 
-##Controles: WASD (Vista top-down)
+## Controles: WASD (Vista top-down)
 
-###1. Objetivo y Alcance
+### 1. Objetivo y Alcance
 Objetivo
 Sobrevivir en una arena abierta enfrentando hordas de enemigos. El personaje se mueve manualmente y ataca de forma automática. Al derrotar enemigos se obtiene experiencia para subir de nivel y adquirir o mejorar habilidades. Si el personaje muere, la partida finaliza y se reinicia desde cero.
 
@@ -19,7 +19,7 @@ Mínimo: Ciclo básico de juego (movimiento, generación de enemigos, ataques au
 
 Máximo: 9 habilidades (activas y pasivas), sistema de mejoras, múltiples tipos de enemigos y jefes, ítems del suelo (salud, escudos, imán de XP), objetos destructibles, resumen de partida y selección de personajes con atributos distintos.
 
-###2. Sistema de Combate y Habilidades
+### 2. Sistema de Combate y Habilidades
 Los ataques se ejecutan automáticamente según el tiempo de recarga (cooldown) de cada habilidad.
 
 Habilidades Activas
@@ -42,12 +42,12 @@ Recatate: Aumenta el daño infligido.
 
 Duplicador: Incrementa en +1 los proyectiles de las habilidades activas.
 
-###3. Personajes
+### 3. Personajes
 Aneu: Inicia con Arma de fuego. Otorga un boost de +10% de velocidad de movimiento.
 
 DonPollo: Inicia con La peligrosa. Posee Escudovich de forma nativa, pero reduce su velocidad de movimiento.
 
-###4. Mapa, Enemigos e Ítems
+### 4. Mapa, Enemigos e Ítems
 Mapa y Dificultad: Escenario abierto de tipo arena con pocos obstáculos para facilitar el esquive. La dificultad escala en daño y vida de los enemigos a medida que transcurre el tiempo.
 
 Experiencia y Niveles: Los enemigos sueltan tokens de XP (billetes/gemas). Al completar la barra de experiencia, el juego se pausa para permitir la selección o mejora de habilidades.
